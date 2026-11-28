@@ -1,2 +1,2 @@
-# Study-Planner---Daymark
+# Daymark
 AI-powered productivity and adaptive study planning platform

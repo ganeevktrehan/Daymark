@@ -1,0 +1,30 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Databases
+*.db
+*.db-*
+*.db-shm
+*.db-wal
+*.sqlite*
+
+# Python
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Frontend
+node_modules/
+dist/
+
+# Backups
+frontend-backup/
+*.bak
+
+# Editor / OS
+.vscode/
+.DS_Store
